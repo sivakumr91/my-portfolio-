@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="2048" viewBox="0 0 2048 2048" fill="none">
+  <!--
+    K. Venkata Siva Kumar — AI Engineer
+    Premium circular brand lockup
+    Dark navy badge · Glowing purple→blue ring · Custom KS monogram
+  -->
+  <defs>
+    <!-- Outer ambient glow -->
+    <radialGradient id="outerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.32"/>
+      <stop offset="45%" stop-color="#8B5CF6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Inner ambient purple light -->
+    <radialGradient id="innerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Badge face — dark navy glass -->
+    <radialGradient id="badgeFace" cx="42%" cy="38%" r="75%">
+      <stop offset="0%" stop-color="#12173A"/>
+      <stop offset="45%" stop-color="#0A0E24"/>
+      <stop offset="100%" stop-color="#050712"/>
+    </radialGradient>
+
+    <!-- Glowing ring border -->
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="50%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+
+    <!-- Monogram metallic gradient -->
+    <linearGradient id="monoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="55%" stop-color="#7C6CF0"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+
+    <!-- Gradient text fill -->
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+
+    <!-- Thin divider lines (fade direction: left/ right) -->
+    <linearGradient id="dividerGradL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="dividerGradR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Glass reflection highlight -->
+    <linearGradient id="glassReflect" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="softBlur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="36"/>
+    </filter>
+    <filter id="glowBlur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="shadowBlur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <!-- ===== OUTER GLOW ===== -->
+  <circle cx="1024" cy="660" r="430" fill="url(#outerGlow)" filter="url(#softBlur)"/>
+
+  <!-- ===== SHADOW UNDER BADGE (tiny depth) ===== -->
+  <ellipse cx="1024" cy="1008" rx="240" ry="20" fill="#000000" opacity="0.40" filter="url(#shadowBlur)"/>
+
+  <!-- ===== BADGE BODY ===== -->
+  <circle cx="1024" cy="660" r="300" fill="url(#badgeFace)" stroke="url(#ringGrad)" stroke-width="10"/>
+
+  <!-- ===== AMBIENT INNER LIGHT ===== -->
+  <circle cx="1024" cy="660" r="290" fill="url(#innerGlow)"/>
+
+  <!-- ===== GLASS REFLECTION (upper gloss) ===== -->
+  <circle cx="1024" cy="660" r="295" fill="url(#glassReflect)"/>
+
+  <!-- ===== RING GLOW (blurred duplicate behind border) ===== -->
+  <circle cx="1024" cy="660" r="300" fill="none" stroke="url(#ringGrad)" stroke-width="18" filter="url(#glowBlur)" opacity="0.55"/>
+
+  <!-- ===== INNER RING DETAIL ===== -->
+  <circle cx="1024" cy="660" r="268" fill="none" stroke="url(#ringGrad)" stroke-width="2" opacity="0.55"/>
+  <circle cx="1024" cy="660" r="260" fill="none" stroke="url(#ringGrad)" stroke-width="1" opacity="0.28"/>
+
+  <!-- ===== KS MONOGRAM (intertwined) ===== -->
+  <g filter="url(#glowBlur)" opacity="0.55">
+    <path d="M 777 832 L 777 480 L 953 660 Z" fill="url(#monoGrad)"/>
+    <path d="M 1271 832 L 1271 480 L 1095 660 Z" fill="url(#monoGrad)"/>
+  </g>
+
+  <!-- K left stroke -->
+  <path d="M 784 826 L 784 494" stroke="url(#monoGrad)" stroke-width="42" stroke-linecap="round"/>
+  <!-- K right upper leg -->
+  <path d="M 800 690 L 972 498" stroke="url(#monoGrad)" stroke-width="36" stroke-linecap="round"/>
+  <!-- K right lower leg -->
+  <path d="M 800 690 L 972 826" stroke="url(#monoGrad)" stroke-width="36" stroke-linecap="round"/>
+
+  <!-- S top curve -->
+  <path d="M 1268 560 C 1190 480 1100 498 1100 596 C 1100 680 1228 660 1228 740 C 1228 830 1160 850 1088 780" stroke="url(#monoGrad)" stroke-width="38" stroke-linecap="round" fill="none"/>
+
+  <!-- ===== SOFT NEON GLOW UNDER MONOGRAM ===== -->
+  <ellipse cx="1024" cy="660" rx="150" ry="120" fill="#8B5CF6" opacity="0.12" filter="url(#glowBlur)"/>
+
+  <!-- ===== BOTTOM TEXT ===== -->
+  <!-- Name: K Venkata Siva Kumar (Poppins SemiBold, letter-spacing 10px, white) -->
+  <text x="1024" y="1240" text-anchor="middle" font-family="Poppins, 'Segoe UI', sans-serif" font-weight="600" font-size="54" fill="#FFFFFF" letter-spacing="10">
+    K VENKATA SIVA KUMAR
+  </text>
+
+  <!-- Divider lines either side of AI ENGINEER -->
+  <line x1="556" y1="1322" x2="864" y2="1322" stroke="url(#dividerGradL)" stroke-width="2"/>
+  <line x1="1184" y1="1322" x2="1492" y2="1322" stroke="url(#dividerGradR)" stroke-width="2"/>
+
+  <!-- AI Engineer (Inter Medium, uppercase, gradient fill) -->
+  <text x="1024" y="1370" text-anchor="middle" font-family="Inter, 'Segoe UI', sans-serif" font-weight="500" font-size="34" fill="url(#textGrad)" letter-spacing="6">
+    AI ENGINEER
+  </text>
+</svg>
+

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <!--
+    KS Monogram — Circular Emblem
+    K. Venkata Siva Kumar · AI Engineer
+    Dark navy badge · Glowing purple→blue ring · Premium glass finish
+  -->
+  <defs>
+    <!-- Outer ambient glow -->
+    <radialGradient id="outerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.35"/>
+      <stop offset="45%" stop-color="#8B5CF6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Inner ambient purple light -->
+    <radialGradient id="innerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Badge face — dark navy glass -->
+    <radialGradient id="badgeFace" cx="42%" cy="38%" r="75%">
+      <stop offset="0%" stop-color="#12173A"/>
+      <stop offset="45%" stop-color="#0A0E24"/>
+      <stop offset="100%" stop-color="#050712"/>
+    </radialGradient>
+
+    <!-- Glowing ring border -->
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="50%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+
+    <!-- Monogram metallic gradient -->
+    <linearGradient id="monoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="55%" stop-color="#7C6CF0"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+
+    <!-- Glass reflection highlight -->
+    <linearGradient id="glassReflect" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="softBlur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="glowBlur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+
+  <!-- ===== OUTER GLOW ===== -->
+  <circle cx="512" cy="512" r="300" fill="url(#outerGlow)" filter="url(#softBlur)"/>
+
+  <!-- ===== BADGE BODY ===== -->
+  <circle cx="512" cy="512" r="200" fill="url(#badgeFace)" stroke="url(#ringGrad)" stroke-width="7"/>
+
+  <!-- ===== AMBIENT INNER LIGHT ===== -->
+  <circle cx="512" cy="512" r="192" fill="url(#innerGlow)"/>
+
+  <!-- ===== GLASS REFLECTION (upper gloss) ===== -->
+  <circle cx="512" cy="512" r="196" fill="url(#glassReflect)"/>
+
+  <!-- ===== RING GLOW ===== -->
+  <circle cx="512" cy="512" r="200" fill="none" stroke="url(#ringGrad)" stroke-width="14" filter="url(#glowBlur)" opacity="0.55"/>
+
+  <!-- ===== INNER RING DETAIL ===== -->
+  <circle cx="512" cy="512" r="178" fill="none" stroke="url(#ringGrad)" stroke-width="1.5" opacity="0.55"/>
+  <circle cx="512" cy="512" r="172" fill="none" stroke="url(#ringGrad)" stroke-width="1" opacity="0.28"/>
+
+  <!-- ===== KS MONOGRAM (intertwined) ===== -->
+  <g filter="url(#glowBlur)" opacity="0.5">
+    <path d="M 372 572 L 372 320 L 510 458 Z" fill="url(#monoGrad)"/>
+    <path d="M 652 572 L 652 320 L 514 458 Z" fill="url(#monoGrad)"/>
+  </g>
+
+  <!-- K left stroke -->
+  <path d="M 378 566 L 378 332" stroke="url(#monoGrad)" stroke-width="28" stroke-linecap="round"/>
+  <!-- K right upper leg -->
+  <path d="M 390 470 L 522 340" stroke="url(#monoGrad)" stroke-width="24" stroke-linecap="round"/>
+  <!-- K right lower leg -->
+  <path d="M 390 470 L 522 564" stroke="url(#monoGrad)" stroke-width="24" stroke-linecap="round"/>
+
+  <!-- S top curve -->
+  <path d="M 648 392 C 592 330 516 344 516 418 C 516 478 618 462 618 520 C 618 588 562 602 504 548" stroke="url(#monoGrad)" stroke-width="26" stroke-linecap="round" fill="none"/>
+
+  <!-- ===== SOFT NEON GLOW UNDER MONOGRAM ===== -->
+  <ellipse cx="512" cy="470" rx="110" ry="90" fill="#8B5CF6" opacity="0.12" filter="url(#glowBlur)"/>
+</svg>
+
